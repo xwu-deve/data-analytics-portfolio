@@ -35,16 +35,15 @@ data-analytics-portfolio/
 ```bash
 pip install -r requirements.txt
 
-# 项目一：零售 BI（需要优衣库销售数据 xlsx）
+# 项目一：零售 BI
 cd 01-retail-bi
 python run_all.py --data "path/to/uniqlo_sell.xlsx"
 
-# 项目二：外汇分析（需要 ECB eurofxref-hist.csv）
+# 项目二：外汇分析
 cd 02-fx-analysis
 python run_all.py --data "path/to/eurofxref-hist.csv"
 ```
 
-两个脚本都只依赖命令行传入的数据路径，不会修改原始数据；图表写入 `figures/`，汇总表写入 `outputs/`。
 
 ## 数据来源
 
